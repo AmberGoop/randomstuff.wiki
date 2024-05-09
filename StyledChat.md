@@ -6,7 +6,7 @@ StyledChat is a mod that gives me, as the server owner, more power over chat, an
 if you would like to change your name color, or don't have one, lmk and i'll change it
 
 
-### non-emoji functionalities
+## non-emoji functionalities
 - `:item:` - displays the item currently in your mainhand
 - `:pos:` - displays your current position in x, y, and z
 - `:day:` - displays the current day on the server
@@ -22,7 +22,7 @@ these can be used inside a regular chat message, i.e.:
 
 sending "i'm at :hp:!" will result in a message that reads: "i'm at 20❤️!"
 
-### tags
+## tags
 tags will modify the way text looks. these tags are available:
 - `<red>text</red>`, which makes the text within the tags red (or any other specified color)
 - `<rainbow>text</rainbow>`, which makes the text a gradient
@@ -33,7 +33,7 @@ tags will modify the way text looks. these tags are available:
 - `~~text~~`, which strikes through your text
 - `||text||`, which hides your message behind grey squares (the message can be revealed by hovering over it with your mouse)
 
-### list of emojis
+## list of emojis
 ![emojilist_export](https://github.com/AmberGoop/randomstuff/assets/77462121/b6bdfa41-1990-41b1-ac10-37822d35c7c5)
 
 if you would like to **submit** an emoji, **keep in mind** that their resolution is **9x9** pixels.
