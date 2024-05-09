@@ -8,14 +8,14 @@ if you would like to change your name color, or don't have one, lmk and i'll cha
 
 non-emoji functionalities:
 
-`:item:` - displays the item currently in your mainhand
-`:pos:` - displays your current position in x, y, and z
-`:day:` - displays the current day on the server
-`:time:` - displays the current time on the server
-`:helmet:` - displays the item equipped in the helmet slot
-`:chest:` - displays the item equipped in the chestplate slot
-`:pants:` - displays the item equipped in the leggings slot
-`:boots:` - displays the item equipped in the boots slot
-`:hp:` - displays your current health, next to a heart icon
-`:food:` - displays your current hunger, next to the food icon
+- `:item:` - displays the item currently in your mainhand
+- `:pos:` - displays your current position in x, y, and z
+- `:day:` - displays the current day on the server
+- `:time:` - displays the current time on the server
+- `:helmet:` - displays the item equipped in the helmet slot
+- `:chest:` - displays the item equipped in the chestplate slot
+- `:pants:` - displays the item equipped in the leggings slot
+- `:boots:` - displays the item equipped in the boots slot
+- `:hp:` - displays your current health, next to a heart icon
+- `:food:` - displays your current hunger, next to the food icon
 
