@@ -7,7 +7,6 @@ if you would like to change your name color, or don't have one, lmk and i'll cha
 
 
 non-emoji functionalities:
-
 - `:item:` - displays the item currently in your mainhand
 - `:pos:` - displays your current position in x, y, and z
 - `:day:` - displays the current day on the server
@@ -19,3 +18,12 @@ non-emoji functionalities:
 - `:hp:` - displays your current health, next to a heart icon
 - `:food:` - displays your current hunger, next to the food icon
 
+certain tags are also supported, such as:
+- `<red>text</red>`, which makes the text within the tags red (or any other specified color)
+- `<rainbow>text</rainbow>`, which makes the text a gradient
+- `*text*`, which makes your text _italic_
+- `**text**`, which makes your text **bold**
+- `***text***`, which makes your text _**italic and bold**_
+- `__text__`, which underlines your text
+- `~~text~~`, which strikes through your text
+- `||text||`, which hides your message behind grey squares (the message can be revealed by hovering over it with your mouse)
