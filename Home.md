@@ -1,5 +1,10 @@
 gonna use this wiki for new plutos non-vanilla mechanics i suppose
 
 - [StyledChat stuff](https://github.com/AmberGoop/randomstuff/wiki/StyledChat)
-- recipe changes (tbd)
-- datapacks (tbd)
+- - chat features
+- - chat styles
+- - emojis
+- [recipes](https://github.com/AmberGoop/randomstuff/wiki/Recipe-Changes)
+- - recipe additions
+- - recipe changes
+- other functionalities (tbd)
