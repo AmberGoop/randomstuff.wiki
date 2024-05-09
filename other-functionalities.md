@@ -4,4 +4,4 @@ falling into the void in the End will result in looping back up to the top of th
 you aren't safe from fall damage, however! bring a few ender pearls, or if you're skillful, a water bucket.
 
 ### chairs
-the chairs in the Town Hall of Frigidale Administration are actual seats! right-click them to take a seat.
+the chairs in the Town Hall of Frigidale Administration are actual seats! right-click them to sit down.
