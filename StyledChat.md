@@ -34,7 +34,8 @@ tags will modify the way text looks. these tags are available:
 - `||text||`, which hides your message behind grey squares (the message can be revealed by hovering over it with your mouse)
 
 ## list of emojis  
-![emojilist_export](https://github.com/AmberGoop/randomstuff/assets/77462121/7d79b75a-84e2-4323-9813-c3e832a254ad)
+![emojilist_export](https://github.com/AmberGoop/randomstuff/assets/77462121/90278106-5e8f-4579-a97d-48e21e514711)
+
 
 
 if you would like to **submit** an emoji, **keep in mind** that their resolution is **9x9** pixels.
