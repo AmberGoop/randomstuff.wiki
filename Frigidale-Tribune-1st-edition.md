@@ -1,16 +1,15 @@
 # The Frigidale Tribune
-13/05/2024
-
+13/05/2024  
 1st edition
 
 ### Table of Contents:
-3 - Introduction
-6 - Local News
-19 - Business
-28 - Sports
-33 - Community News
-35 - Reader Mail
-36 - From Staff
+3 - Introduction  
+6 - Local News  
+19 - Business  
+28 - Sports  
+33 - Community News  
+35 - Reader Mail  
+36 - From Staff  
 
 ***
 
