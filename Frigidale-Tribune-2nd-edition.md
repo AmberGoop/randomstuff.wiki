@@ -164,7 +164,7 @@ Bonjour, Jack D'Bordeaux is the name. My specialty is cinema, and all the inner 
 
 That's all we have for this edition, dearies!! It's been a while, but I truly hope it was worth the wait!!
 
-Signing off:
+Signing off:  
 -Charlene  
 -Oliver  
 -Pamela  
