@@ -27,49 +27,70 @@ Enjoy this new edition!
 ## Local News: p.6-p.27
 
 ### New Park Under Development  
-_By Oliver Porter_
+_By Oliver Porter_  
 
 The Frigidale Town Hall has announced that the city's new park's design is "almost complete". The park had previously been announced to the public through a town hall meeting, where it was reported to be coming "very soon". Construction has not yet begun, but the area behind Boothole Pond, where the park is to be built, is already closed off. The park is being designed by architect Rick Ann Mortar, best known for designing the Triple Lake Park in Capital City. Construction is expected to begin shortly after the design is completed.  
 "With the new park, we wanted to rescue a lot of Frigidale's original wildlife", Frigidale Secretary of Ecology Gilly Newton said. "So, we've got plenty of cherry trees and such, and we're also trying to make it a space where Frigidale's wild animals can safely life".
 
 ### New Currency Symbol Introduced  
-_By Oliver Porter_
+_By Oliver Porter_  
 
 The nation's Central Bank has recently announced the issuing of a new symbol for the Lunarian Pound, following the conclusion of a nation-wide designing contest. The winning design (`symbol unavailable`) was chosen through a public poll and received over 2 million votes. It was designed by 33-year old Art Smiley from Weathington, FI, who received a 500,000$ cash prize for it, with the runners-up each receiving 100,000$. This new symbol is accompanied by a change in the use of legal tender in the country, which will be adressed in p.32.
 
-### Kanny Vetoes Frigidale Expansion Act
-_By Oliver Porter_
+### Kanny Vetoes Frigidale Expansion Act  
+_By Oliver Porter_  
 
 Last Wednesday (05), Mayor Gregory Kanny's veto on the Frigidale Expansion Act was passed by the Frigidale Chambers, of which the majority is held by Kanny supporters. The act would permit the claiming of inhabited areas around the Frigidale region for construction purposes. Having previously passed the Chambers, it is suspected that the bill was vetoed in big part due to the commotion of councilpeople regarding Frigidale's wildlife. The problem was brought to their attention after a recent field meeting organized by the Frigidale Administration.  
-"Oh man, it as... man, it sure did have an effect, seeing all those wolves all sad and shivering", councilman Ed Orbs said to the tribune. "It really made me see just how damned our animals are. I couldn't possibly let them be in an even worse state, and so I voted for the veto", he added. Had the veto been overriden`[sic]`, it is likely that the Town Hall would have seeked to use the freed areas for expanding the under-construction park, as they did with the Frigidale Unclaimed Land Bill.
+"Oh man, it as... man, it sure did have an effect, seeing all those wolves all sad and shivering", councilman Ed Orbs said to the tribune. "It really made me see just how damned our animals are. I couldn't possibly let them be in an even worse state, and so I voted for the veto", he added. Had the veto been overridden, it is likely that the Town Hall would have seeked to use the freed areas for expanding the under-construction park, as they did with the Frigidale Unclaimed Land Bill.
+
+### Local Delinquents At It again  
+__By Pamela Sugarteef__  
+
+This week, Frigidale was once again terrorized by two rowdy youths known as Vance Krelborn and Robot Girl. The duo is infamous for this sort of mischief, and has faced the law many times. Even still, they are not known for being particularly dangerous, and mostly commit smaller infractions, such as spray-painting in public spaces and kicking over trash cans.  
+"Oh, dear, it's quite a bother, honestly", said pensioner Marie Buffoons, whose front wall was vandalized by the duo recently. "They come in the middle night, when you're watching your show, and then they make a silly painting on your house, and by the time you get to them, they're already gone. But I must say they have done quite a nice paint job. Look at this, I think it's a cute little tiger", she continued. Detective Tom Serektops, who has dealt with the two multiple times, has been quoted as saying "they're not bad kids, they just need to straighten up. Eventually they'll grow out of this attitude".  
+Truly, we all perform regrettable actions when we're young. Some a little more destructive than others, but as long as no one is seriously harmed, this reporter does not believe she has the power to judge anyone.
+
+### Hoover to Kanny: "here's the Beef?"  
+__By Pamela Sugarteef__  
+
+Last Friday, Frigidians got to choose between watching the first mayoral election debate or watching the great clown Drops perform at the local circus. Regrettably, there was little difference between the two. The mayoral debates were a decadent storm if insults, ignorance and debauchery of the lowest level. Long gone are the days of mutual respect and camaraderie between candidates; nowadays it all boils down to whoever can get the best soundbite for the tabloids. The highlights (if you can even call them that) of the night were, no doubt, the exchanges between the two main runners, Ashley Hoover and incumbent Gregory Kanny, whose rivalry is undefeated. Surprisingly, the two acted reasonably civil, maintaining composure and not resorting to name-calling. Notably, Hoover criticized Kanny's campaign promises, calling them "weak" and "poorly-sustained", leading her to evoke the tagline from fast food chain Mandy's famous commercial: "Where's the beef?"  
+Kanny resisted the blow, taking this as an opportunity to explain his campaign trail proposals in more detail. The incumbent mayor then proceeded to criticize Hoover's notable corruption scandals, recently unveiled to the public. Shockingly, Ashley did not deny the allegations, instead admitting her mistakes, and (quite insincerely) promising to the people of Frigidale that such actions will not be repeated under her government. Of course, she then proceeded to suggest that Kanny's government is, itself, corrupt, which as far as the public is concerned, is an unfounded allegation.  
+Even if the debates between the two were filled with visible vitriol, their public image has remained intact after them, which cannot be said for other candidates. In a surprising show of ignorance, a brawl nearly erupted on the town hall floor between candidates Parsley Thornik and Wulfrod Bigshot, with the latter calling Parsley's wife a "cheap two-timer". It is easy to see why the elections in our city always boil down to kanny vs. Hoover.
 
 ***
-## Business: p.19-p.27
+## Business: p.28-p.42
 
-### Game Industry Performing Better Than Ever
-_By Phinx Mumsy_
-
-The gaming industry has recently witnessed one of the greatest rises in its history, reports say. Game company profits have enjoyed a sizeable increase as sales continue to get higher. This phenomenon is being attributed to the lower taxes regarding game imports and production, as well as the successful launch of the BytePlayer 5 last month.  
-"I've never seen so many people come in to buy games", says S. Dukowski, owner of a store that she described as "selling geek wares". "Usually, people come in to get comic books, which has always been a pretty stable market. But now, not only are people buying more games, I'm also selling them for cheaper, and turning in even more of a profit. It makes a lot of sense to me, really, because recently, we've been seeing great launches like The Gems of Destiny II selling buckets, and I suppose that kinda boosts the industry".  
-Current trends do not indicate a bubble, but investors beware. The launch of the Nessdo Flip is slated for next month, and depending on how it goes, we might see the industry either rise even more or begin to fall.
-
-### M&A Enjoys Success In Frigidale
+### Red Horizon Profits For First Semester Down  
 _By Heather Dimtime_
 
-Mark & Animus Credit and Loans, more known as simply M&A, has been experiencing moderate success in its recently opened Frigidale firm. The bank, as implied, specializes in giving out loans, but is also known for its interest rates.  
-"Uh, yeah, I'd say we're doing a pretty good job here, yeah", said Fred Slywood, manager of the Frigidale Branch. "You know, all that coal, and stuff... Yeah. We're keeping it safe", he concluded. We do not know what exactly he intended to say with this, but there is veracity to his statement. Upon inspection, surveyors found that M&A's vaults are appropriately protected against robbery, featuring thick obsidian walls and several-digit codes.  
-Data shows that most of the bank's accounts are people that have switched from another bank, rather than brand new accounts. This, then, is a sign that the bank has earned its reputation - it's hard to get someone to switch. Frigidale was one of the 12 new firms inaugurated this trimester, and profits have already gone up considerably.
+As the fiscal year's first semester comes to a close, the profit margin for Redstone wares giant Red Horizon suffers a massive hit. It is speculated that the loss is caused by a nationwide delay in the store's stocking, presumably as a consequence of the recent Pomegranate Falls floodings, which is where the company supplies its Redstone. A new installment of the franchise was recently inaugurated in Frigidale, and so, we ate the Frigidale Tribune were able to interview the CEO James Cornson directly, looking for his opinions on the profit drop. The interview is as follows:  
+"I've been thinking. When life gives you glowberries? Don't make glowberry wine. Make life take the glowberries back! Get mad! I don't want your damn glowberries! What am I supposed to do with these? Demand to see life's manager! Make life rue the day it thought it could give James Cornson glowberries! Do you know who I am? I'm the man who's gonna burn your house down! With the glowberries! I'm going to get my engineers to invent a combustible glowberry that burns your house down!"  
+We do not know what he intended to say by this. If you have any idea, contact us.  
+
+### Changes In Legal Tender Rolled Out Nationwide  
+_By Phinx Mumsy_
+
+This week, People and banks all around the country are scurrying to their safes in order to get all the Iron Ingots they can trade. The Central Bank has announced that, effective now, Iron Ingots are no longer accepted as legal tender in the value of 10$. This change, the Central Bank has said, was made "necessary" due to the massive amount of them entering the economy, which was a direct consequence of the accessibility of "farms" that produce the material (one such example being those involving Iron Golems). If this was allowed to continue, ti would have lead to catastrophic inflation in a level not seen before. Instead, Raw Iron is now accepted in place of Ingots. Additionally, Raw Gold and Diamonds will also start being accepted, bearing the values of 20$ and 100$, respectively.
+
+### Demand For Butter Substitutes Oddly High  
+__By Phinx Mumsy__
+
+As the first semester comes to a close, markt trends and anomalies from all kinds of markets are now ours to analyze. One particular oddity, in regards to the food industry, is a mysterious increase in the demabd for butter substitute products, such as "What Is This utter Anyways!?". It has gone up nearly 217% compared to the previous semester, with profits skyrocketing for companies specialized in these products; but noone really knows why. Census data shows that the amount of lactose-intolerant people in the nation remains steady as ever; that is to say, low. No health fads regarding margarine and similar products have surfaced, either, leading us to believe this is just another one of those unexplained happenings that show up from time to time. Either way, we recommend investing now on companies suchas Notbutex and Cow Inc., as this bizarre trend seems to be keeping itself steady.
+
+### Libra Enterprises Announces Some Kind Of Flying Machine  
+__By Heather Dimtime__
+
+This Saturday, during their annual Libra Presents, tech giant Libra Enterprises has teased towards "a new and provocactive way to fly". The CEO, Herman Libra, described the machine as being "the slickest flying thing you've ever seen, slicker than a butterfly in the summer wind" and  "fun for the whole family, even those families that are only one or two people". Insider leaks have described the upcoming apparatus as some sort of "customizable jetpack with wings", where the user will presumably attach the device to their back and fly to where they want, either manually or automatically. No other official information has been released on the device, other than its price margin, starting with 10,000$. We suspect that this is another of Herman's pet projects that everyone else in the company is afraid to veto. Well, in the end, we'll have to wait and see. It would be pretty cool to be able to fly on my own...
 
 ***
 
-## Sports: p.28-p.32
+## Sports: p.43-p.50
 
-### Frigidale Favorite To Win Frostball Tournament
+### Even Far From Home, Frigidale Is Still Rockin' On
 _By Chuck Thursky_
 
-This year will be the first time in the history of the sport that the Annual Frostball Tournament will not be held in Frigidale Stadium. But don't worry, folks; there's a great reason for it. This year, Frigidale's been selected as the host of the Nature State Fair, which basically means that we're gonna care for a bunch of exotic animals and show 'em to people. 'Course, some animals need to live in cold places, and there's no colder place in Frigidale than the Stadium (but the mall sure does try)! Ain't that a noble cause?  
-So, because they can't just cancel the games, they'll be happening in Southporttown's stadium instead, which is being properly iced in preparation for it. even away from home, we're still the best at our sport - that's right, Frigidale is projected to win this year! With such star players as the amazin' Summers Dimtime and the dashing Dolph Juan, who could possibly stop us? Maybe a bad coach could - but this year, we've got my best pal Buddy Bloomberg as the coach, so you better believe we're bringing that trophy back home! Stay tuned, folks, cause I'm going to be there in Southporttown writin' about all the games!  
-Your bud Chuck OUT!
+Hey there, folks! Your pal Chuck is pleased to report, straight from Southporttown, that Frigidale is absolutely SWEEPING this year's Frostball Tournament! Four matches played, and guess how many we lost? That's right - a big round zero of them! From what it looks like, playing in Southporttown instead of Frigidale has only served to strengthen our lineup - you don't want to embarass yourself in front of foreigners! There's no beating around the bush here, folks - Frigidale is truly set up to bring the cup home!  
+Those of you who have watched the game may have noticed a strong fervor in the player's eyes, in the way they play - and I, Chuck Thursky, a Frostball commentator for 32 years, have never seen ANYTHING like that before! Just keep right on cheering and rooting for our team, and we can get that win! Your pal Chuck OUT!
 
 ***
 
