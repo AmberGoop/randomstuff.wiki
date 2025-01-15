@@ -50,7 +50,7 @@ This week, Frigidale was once again terrorized by two rowdy youths known as Vanc
 "Oh, dear, it's quite a bother, honestly", said pensioner Marie Buffoons, whose front wall was vandalized by the duo recently. "They come in the middle night, when you're watching your show, and then they make a silly painting on your house, and by the time you get to them, they're already gone. But I must say they have done quite a nice paint job. Look at this, I think it's a cute little tiger", she continued. Detective Tom Serektops, who has dealt with the two multiple times, has been quoted as saying "they're not bad kids, they just need to straighten up. Eventually they'll grow out of this attitude".  
 Truly, we all perform regrettable actions when we're young. Some a little more destructive than others, but as long as no one is seriously harmed, this reporter does not believe she has the power to judge anyone.
 
-### Hoover to Kanny: "here's the Beef?"  
+### Hoover to Kanny: "Where's the Beef?"  
 __By Pamela Sugarteef__  
 
 Last Friday, Frigidians got to choose between watching the first mayoral election debate or watching the great clown Drops perform at the local circus. Regrettably, there was little difference between the two. The mayoral debates were a decadent storm if insults, ignorance and debauchery of the lowest level. Long gone are the days of mutual respect and camaraderie between candidates; nowadays it all boils down to whoever can get the best soundbite for the tabloids. The highlights (if you can even call them that) of the night were, no doubt, the exchanges between the two main runners, Ashley Hoover and incumbent Gregory Kanny, whose rivalry is undefeated. Surprisingly, the two acted reasonably civil, maintaining composure and not resorting to name-calling. Notably, Hoover criticized Kanny's campaign promises, calling them "weak" and "poorly-sustained", leading her to evoke the tagline from fast food chain Mandy's famous commercial: "Where's the beef?"  
@@ -87,32 +87,90 @@ This Saturday, during their annual Libra Presents, tech giant Libra Enterprises 
 ## Sports: p.43-p.50
 
 ### Even Far From Home, Frigidale Is Still Rockin' On
-_By Chuck Thursky_
+__By Chuck Thursky__
 
 Hey there, folks! Your pal Chuck is pleased to report, straight from Southporttown, that Frigidale is absolutely SWEEPING this year's Frostball Tournament! Four matches played, and guess how many we lost? That's right - a big round zero of them! From what it looks like, playing in Southporttown instead of Frigidale has only served to strengthen our lineup - you don't want to embarass yourself in front of foreigners! There's no beating around the bush here, folks - Frigidale is truly set up to bring the cup home!  
 Those of you who have watched the game may have noticed a strong fervor in the player's eyes, in the way they play - and I, Chuck Thursky, a Frostball commentator for 32 years, have never seen ANYTHING like that before! Just keep right on cheering and rooting for our team, and we can get that win! Your pal Chuck OUT!
 
-***
+### All About Pickleball - The Latest Health Fad  
+__By Brigitte Sprout__  
 
-## Community News: p.33-p.34
-
-### Local Metal Band To Have First Show
-_By Pamela Sugarteef_
-
-This weekend, the local band known as "The Spring Allergies" will be having their first show. They will be playing at the parking lot of the Suptrsport Shop, located in 079 Melowtree Street. The band has four members: singer and frontwoman Patty Nepson, guitarist and notable local punk Vance Krelborn, bassist Myke Log and drummer Orville Phytton. The show will happen on Saturday and is free to attend.
+If you consider yourself an active person, I have no doubts that you've heard of pickleball in the last few weeks. But, if you are anything like I was before I wrote this article, you might have zero idea of what it is, and that's why I'm here to explain it to you!  
+Pickleball is an eccentric sport that has been catching the country by wave. It consists, basically, of going into a large field, with at least four other people, that has dozens of pickles scattered around. The goal is to gather the most pickles in the least amount of time, forming a large "ball" of pickles in the process, hence this name. It's easy to see why it's so popular, and indeed, not only is it fun, it is also a healthy activity, exercising the lungs, heart and legs. Don't think twice: If you have free time this weekend, try it! You won't regret it. Pickleball is truly a great experience for people of all ages. Bring family and friends! Make a picnic! Push yourself to really get those pickles! This is one of those few times where I can actually recommend a health fad.
 
 ***
 
-## Reader Mail: p.35-p.35
+## Entertainment: p.51-p.60
 
-(This is our first edition, so we don't have any mail yet. However, we'd love to hear what you think of this edition! If you have anything to say, send your mail to 878 Mt. Place.  
--Charlene)
+### Feeling Down? The Great Clown Drops Is In Town
+_By Ann Sidney_
+
+For the next 2 weeks, Frigidale is graced by the presence of the great clown Drops! Nicknamed as such due to his famous gumdrop act, Drops has achieved international fame due to his immense oeuvre of acts, varying from stand-up to the old pie-in-the-face gags. He will be performing at several locations during the weekends, most notably, the Frigidale Theater and the Splendid Virtual Circus. Bring tissues - you'll laugh so hard you'll start to cry! Out of all his acts, my personal favorite has to be the "sugar-me-do". It's better seen than explained, which holds for a lot of stuff on this business. Don't waste your opportunity - grab a ticket today!
+
+### Claws II Trailer Released
+__By Jack D'Boreaux__
+
+Audiences all around the world were thrilled and left on the edge of their seats by the action-packed genius of Spliffen Steelberg's Claws. Unfortunately for all of us, as we are about to take a cold water bath with the cash-grabbingly horrendous sequel Claws II - Secrets of Clawland.  
+The Movie, unceremoniously announced through way of overedited trailer, spits in the face of all those who expect integrity in cinema, as well as the legacy of formerly legendary director Steelberg. The ridiculousness begins right in the first minute of the trailer: we, the audience, are now supposed to believe that the giant crab that plagued Beachtown in the original blockbuster is actually the heir to some sort of secret kingdom of crabs? What, has Steelberg been reading one too many science fiction books these days? Then, we discover that the crab kingdom is planning to launch an all-out attack on Beachtown, which I supposeos believable if you ignore the surrealism of a crab kingdom. But - almost as if intentionally designed to make everyone mad - the protagonist of the film, who is also the son of the previous movie's protagonist, is sent to the crab palace to attempt to negotiate - and ends up sympathizing with them? As if they aren't attempting to burn his city down to a crisp for seemingly no reason at all? What's even worse - the crabs have the power to assume human form, and the cliché female interest is none other than one of them, seduced by the Gollywoodian beauty of the protagonist.  
+Honestly, I am starting to think that Steelberg has gone completely senile and should probably be kept away from cameras. Not to mention the awful CGI; my 7-year old niece has made better 3D artwork on the  family computer. In short, Claws II is almost definitely not worth your time, but it is ready to be the target of my worst review since Dogs.
 
 ***
 
-## A Note From Staff
+## Reader Mail: p.61-p.62
 
-You've reached the end of the very first edition of the Frigidale Tribune. And, without a doubt, you must have felt overjoyed reading those high-quality news! Since this is our first edition, we weren#t able to write as much as we'd like here. But we seeked to bring a detailed report of what's new and important in Frigidale this week. We hope we did well! Don't forget to give us feedback, dears!!
+"An informative read."  
+-Thomas Woolworth
 
-Yours truly,  
--Charlene
+"My sister's in this. Hey, sis!  
+-Summers Dimtime
+
+"At last, an intellectual publication, suited for those of higher intellectual prowess."  
+-Soph Endstone
+
+"Great for readin', even better for fish wrappin'!"  
+-Fishmonger Charlie  
+
+"Haven't read anything so good since I was 19... goodness, it's been a while."  
+-Marie Buffoons
+
+"You people suck."  
+-Ashley Hoover
+
+***
+
+## A Few Notes From Staff
+
+Hello, dearies!! It's Charlene here! Since the last edition, many people have been wanting to know more about the staff and getting to know their personalities. Well, we thought it'd be a great idea to write about ourselves! Starting with me:  
+
+Hi, I'm Charlene Inkwell! My greatest goal in life is to make at least one person smile per day, and that is what drives me through all my actions. By creating and editing the Tribune, I hope to make everyone the slightest bit more happy by knowing they are getting the best news in all of Frigidale! I'm also a lover all things pink - mainly shrimps. You'll often find me having tea at the Cupcake Manufacturer.  
+
+Greetings, I'm Oliver Porter. I am an appreciator of the quaint things in life: drinking good wine, eating good cheese, discussing politics with friends, traffic jams. Writing is my hobby - my profession is living well. I always go straight to the point. I find that it has better results most of the time.  
+
+The name's Pamela. Pamela Sugarteef. My two compromises are bringing you, the reader, the truth and screwing over Hoover Corp. I don't play around - when I have a goal, I don't stop until it's fully reached. Sugarteef is my last name, but I do have somewhat of a sweet tooth. Can you blame me? Cotton candy is delicious.
+
+Hi, I'm Phinx Mumsy! I've always been somewhat of a shy guy- never been able to make contact with new people and always stumbled over my words. But writing has brought me a way to voice my thoughts in a sincere way, and I can only thank the Tribune for giving me this job! Economics fascinate me, and I always pay a watchful eye on the way the market fluctuates. Maybe too watchful an eye. Oh well.
+
+Sup, Heather Dimtime here. I'm the kind of person that likes to be at the front stage in everything. Whenever there's an announcement or an inauguration, I'm gonna be there with my trusty notepad. I enjoy seeing the way all those tech moguls and big shots think. It's very fascinating, I think, and it brings all of that business stuff into a new light for me. Also, yes, it is Dimtime as in the frostball player Summers Dimtime. We're sisters!
+
+Your pal Chuck Thursky here! You're probably alreadyd familiar with me - I'm a pretty notorious frostball commentator. I've never really wrote anything before, but goll,y I sure am loving it! Frostball is a beauatiful sport, and I want everyone to know everything about it, and I try to do that in my own lighthearted way. People say I'm funny, but I don't think that's true. I'm fun! I'm always smiling and stuff! And I try to make everyone else see the fun side of life, too.
+
+Hi, I'm Brigitte Sprout! A former athlete, I've now made my career all things health related, being it sports, exercise, or even diet. I don't think anyone should live without seeing the full potential of their body - that's quote by some philosopher - and that's what I'm here for: giving you tips on how to live life to the fullest. Hint: The key is balance!
+
+Oh, hey there, I'm Ann Sidney, but you can call me Ann! Well, you probably are already gonna call me Ann... But back to the point! I noticed that, whenever something fun happens in our city, there's a lot of people that simply don't hear about it and fully miss out! What an injustice! I, as a lover of all things entertainment, seek to spread those events to everyone, so that everyone can have a fun time. Isn't that what we're here for, anyways? having fun? I think it is. But who knows?
+
+Bonjour, Jack D'Bordeaux is the name. My specialty is cinema, and all the inner workings of this art form. From the worst to the best, I seek to  fully deconstruct every movie bit by bit, in order to discover what truly makes it special (or not). In doing this, I also attempt to save people's time by driving them away from terrible family comedies and into groundbreaking films. Some will disagree, but I believe the finesse of cinema is there to be appreciated, and not to be spat on.
+
+***
+
+That's all we have for this edition, dearies!! It's been a while, but I truly hope it was worth the wait!!
+
+Signing off:
+-Charlene  
+-Oliver  
+-Pamela  
+-Phinx  
+-Heather  
+-Chuck  
+-Brigitte  
+-Ann  
+-Jack
