@@ -44,14 +44,14 @@ Last Wednesday (05), Mayor Gregory Kanny's veto on the Frigidale Expansion Act w
 "Oh man, it as... man, it sure did have an effect, seeing all those wolves all sad and shivering", councilman Ed Orbs said to the tribune. "It really made me see just how damned our animals are. I couldn't possibly let them be in an even worse state, and so I voted for the veto", he added. Had the veto been overridden, it is likely that the Town Hall would have seeked to use the freed areas for expanding the under-construction park, as they did with the Frigidale Unclaimed Land Bill.
 
 ### Local Delinquents At It again  
-__By Pamela Sugarteef__  
+_By Pamela Sugarteef_ 
 
 This week, Frigidale was once again terrorized by two rowdy youths known as Vance Krelborn and Robot Girl. The duo is infamous for this sort of mischief, and has faced the law many times. Even still, they are not known for being particularly dangerous, and mostly commit smaller infractions, such as spray-painting in public spaces and kicking over trash cans.  
 "Oh, dear, it's quite a bother, honestly", said pensioner Marie Buffoons, whose front wall was vandalized by the duo recently. "They come in the middle night, when you're watching your show, and then they make a silly painting on your house, and by the time you get to them, they're already gone. But I must say they have done quite a nice paint job. Look at this, I think it's a cute little tiger", she continued. Detective Tom Serektops, who has dealt with the two multiple times, has been quoted as saying "they're not bad kids, they just need to straighten up. Eventually they'll grow out of this attitude".  
 Truly, we all perform regrettable actions when we're young. Some a little more destructive than others, but as long as no one is seriously harmed, this reporter does not believe she has the power to judge anyone.
 
 ### Hoover to Kanny: "Where's the Beef?"  
-__By Pamela Sugarteef__  
+_By Pamela Sugarteef_  
 
 Last Friday, Frigidians got to choose between watching the first mayoral election debate or watching the great clown Drops perform at the local circus. Regrettably, there was little difference between the two. The mayoral debates were a decadent storm if insults, ignorance and debauchery of the lowest level. Long gone are the days of mutual respect and camaraderie between candidates; nowadays it all boils down to whoever can get the best soundbite for the tabloids. The highlights (if you can even call them that) of the night were, no doubt, the exchanges between the two main runners, Ashley Hoover and incumbent Gregory Kanny, whose rivalry is undefeated. Surprisingly, the two acted reasonably civil, maintaining composure and not resorting to name-calling. Notably, Hoover criticized Kanny's campaign promises, calling them "weak" and "poorly-sustained", leading her to evoke the tagline from fast food chain Mandy's famous commercial: "Where's the beef?"  
 Kanny resisted the blow, taking this as an opportunity to explain his campaign trail proposals in more detail. The incumbent mayor then proceeded to criticize Hoover's notable corruption scandals, recently unveiled to the public. Shockingly, Ashley did not deny the allegations, instead admitting her mistakes, and (quite insincerely) promising to the people of Frigidale that such actions will not be repeated under her government. Of course, she then proceeded to suggest that Kanny's government is, itself, corrupt, which as far as the public is concerned, is an unfounded allegation.  
@@ -73,12 +73,12 @@ _By Phinx Mumsy_
 This week, People and banks all around the country are scurrying to their safes in order to get all the Iron Ingots they can trade. The Central Bank has announced that, effective now, Iron Ingots are no longer accepted as legal tender in the value of 10$. This change, the Central Bank has said, was made "necessary" due to the massive amount of them entering the economy, which was a direct consequence of the accessibility of "farms" that produce the material (one such example being those involving Iron Golems). If this was allowed to continue, ti would have lead to catastrophic inflation in a level not seen before. Instead, Raw Iron is now accepted in place of Ingots. Additionally, Raw Gold and Diamonds will also start being accepted, bearing the values of 20$ and 100$, respectively.
 
 ### Demand For Butter Substitutes Oddly High  
-__By Phinx Mumsy__
+_By Phinx Mumsy_
 
 As the first semester comes to a close, markt trends and anomalies from all kinds of markets are now ours to analyze. One particular oddity, in regards to the food industry, is a mysterious increase in the demabd for butter substitute products, such as "What Is This utter Anyways!?". It has gone up nearly 217% compared to the previous semester, with profits skyrocketing for companies specialized in these products; but noone really knows why. Census data shows that the amount of lactose-intolerant people in the nation remains steady as ever; that is to say, low. No health fads regarding margarine and similar products have surfaced, either, leading us to believe this is just another one of those unexplained happenings that show up from time to time. Either way, we recommend investing now on companies suchas Notbutex and Cow Inc., as this bizarre trend seems to be keeping itself steady.
 
 ### Libra Enterprises Announces Some Kind Of Flying Machine  
-__By Heather Dimtime__
+_By Heather Dimtime_
 
 This Saturday, during their annual Libra Presents, tech giant Libra Enterprises has teased towards "a new and provocactive way to fly". The CEO, Herman Libra, described the machine as being "the slickest flying thing you've ever seen, slicker than a butterfly in the summer wind" and  "fun for the whole family, even those families that are only one or two people". Insider leaks have described the upcoming apparatus as some sort of "customizable jetpack with wings", where the user will presumably attach the device to their back and fly to where they want, either manually or automatically. No other official information has been released on the device, other than its price margin, starting with 10,000$. We suspect that this is another of Herman's pet projects that everyone else in the company is afraid to veto. Well, in the end, we'll have to wait and see. It would be pretty cool to be able to fly on my own...
 
@@ -87,13 +87,13 @@ This Saturday, during their annual Libra Presents, tech giant Libra Enterprises 
 ## Sports: p.43-p.50
 
 ### Even Far From Home, Frigidale Is Still Rockin' On
-__By Chuck Thursky__
+_By Chuck Thursky_
 
 Hey there, folks! Your pal Chuck is pleased to report, straight from Southporttown, that Frigidale is absolutely SWEEPING this year's Frostball Tournament! Four matches played, and guess how many we lost? That's right - a big round zero of them! From what it looks like, playing in Southporttown instead of Frigidale has only served to strengthen our lineup - you don't want to embarass yourself in front of foreigners! There's no beating around the bush here, folks - Frigidale is truly set up to bring the cup home!  
 Those of you who have watched the game may have noticed a strong fervor in the player's eyes, in the way they play - and I, Chuck Thursky, a Frostball commentator for 32 years, have never seen ANYTHING like that before! Just keep right on cheering and rooting for our team, and we can get that win! Your pal Chuck OUT!
 
 ### All About Pickleball - The Latest Health Fad  
-__By Brigitte Sprout__  
+_By Brigitte Sprout_  
 
 If you consider yourself an active person, I have no doubts that you've heard of pickleball in the last few weeks. But, if you are anything like I was before I wrote this article, you might have zero idea of what it is, and that's why I'm here to explain it to you!  
 Pickleball is an eccentric sport that has been catching the country by wave. It consists, basically, of going into a large field, with at least four other people, that has dozens of pickles scattered around. The goal is to gather the most pickles in the least amount of time, forming a large "ball" of pickles in the process, hence this name. It's easy to see why it's so popular, and indeed, not only is it fun, it is also a healthy activity, exercising the lungs, heart and legs. Don't think twice: If you have free time this weekend, try it! You won't regret it. Pickleball is truly a great experience for people of all ages. Bring family and friends! Make a picnic! Push yourself to really get those pickles! This is one of those few times where I can actually recommend a health fad.
@@ -108,7 +108,7 @@ _By Ann Sidney_
 For the next 2 weeks, Frigidale is graced by the presence of the great clown Drops! Nicknamed as such due to his famous gumdrop act, Drops has achieved international fame due to his immense oeuvre of acts, varying from stand-up to the old pie-in-the-face gags. He will be performing at several locations during the weekends, most notably, the Frigidale Theater and the Splendid Virtual Circus. Bring tissues - you'll laugh so hard you'll start to cry! Out of all his acts, my personal favorite has to be the "sugar-me-do". It's better seen than explained, which holds for a lot of stuff on this business. Don't waste your opportunity - grab a ticket today!
 
 ### Claws II Trailer Released
-__By Jack D'Boreaux__
+_By Jack D'Boreaux_
 
 Audiences all around the world were thrilled and left on the edge of their seats by the action-packed genius of Spliffen Steelberg's Claws. Unfortunately for all of us, as we are about to take a cold water bath with the cash-grabbingly horrendous sequel Claws II - Secrets of Clawland.  
 The Movie, unceremoniously announced through way of overedited trailer, spits in the face of all those who expect integrity in cinema, as well as the legacy of formerly legendary director Steelberg. The ridiculousness begins right in the first minute of the trailer: we, the audience, are now supposed to believe that the giant crab that plagued Beachtown in the original blockbuster is actually the heir to some sort of secret kingdom of crabs? What, has Steelberg been reading one too many science fiction books these days? Then, we discover that the crab kingdom is planning to launch an all-out attack on Beachtown, which I supposeos believable if you ignore the surrealism of a crab kingdom. But - almost as if intentionally designed to make everyone mad - the protagonist of the film, who is also the son of the previous movie's protagonist, is sent to the crab palace to attempt to negotiate - and ends up sympathizing with them? As if they aren't attempting to burn his city down to a crisp for seemingly no reason at all? What's even worse - the crabs have the power to assume human form, and the cliché female interest is none other than one of them, seduced by the Gollywoodian beauty of the protagonist.  
