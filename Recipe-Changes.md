@@ -30,6 +30,11 @@ raw ore blocks can be blasted into their respective blocks (note: a blast furnac
 this will take longer than smelting an individual ingot, but half as long as smelting 9, thus it is still worth doing.  
 ![grafik](https://github.com/AmberGoop/randomstuff/assets/77462121/5470b750-e30e-4ed9-b080-315be3222e78)
 
+hoppers are slightly cheaper than usual.   
+![grafik](https://github.com/user-attachments/assets/76f36188-4df8-4899-8ce8-60bbba390026)
+
+
+
 stairs and slabs can be un-crafted into their respective blocks.  
 ![grafik](https://github.com/AmberGoop/randomstuff/assets/77462121/69f26001-c4d3-4da8-a180-b13ee6a37b22)
 
