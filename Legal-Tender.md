@@ -22,3 +22,8 @@ Zinc Ingot: 10$
 Raw Iron: 10$  
 Raw Gold: 20$  
 Diamond: 100$  
+## Invalid Legal Tender
+Charcoal is no longer valid legal tender due to being easily farmable.  
+Iron Ingots are invalid legal tender due to being easily farmable.  
+Gold Ingots are invalid legal tender due to being easily farmable.  
+Copper (ingots and block) is invalid legal tender due to not being valuable enough.  
