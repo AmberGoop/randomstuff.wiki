@@ -12,8 +12,8 @@ Copper (ingots and block) is invalid legal tender due to not being valuable enou
 
 # New Charon
 ## Valid Legal Tender
-Carbonized Iron Coin: 0.1$  
-Carbonized Iron Ingot: 0.5$  
+Steel Coin: 0.1$  
+Steel Ingot: 0.5$  
 Stone Coal: 1$  
 Brass Coin: 1$  
 Brass Ingot: 5$  
