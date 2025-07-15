@@ -23,8 +23,8 @@ Diamond: 100$
 Steel Coin: 0.1$  
 Brass Coin: 1$  
 Zinc Coin: 5$  
-Gold Coin: 10$
-Diamond Coin: 50$
+Gold Coin: 10$  
+Diamond Coin: 50$  
 
 ## Invalid Legal Tender
 Charcoal is no longer valid legal tender due to being easily farmable.  
