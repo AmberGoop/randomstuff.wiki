@@ -3,7 +3,7 @@
 Stone Coal: 1$  
 Charcoal: 0.5$  
 Raw Iron: 10$  
-Raw Gold: 20$  
+Raw Gold: 20$    
 Diamond: 100$  
 ## Invalid Legal Tender
 Iron Ingots are invalid legal tender due to being easily farmable.  
@@ -17,7 +17,7 @@ Stone Coal: 1$
 Brass Ingot: 5$  
 Zinc Ingot: 10$  
 Raw Iron: 10$  
-Raw Gold: 20$ 
+Raw Gold: 20$   
 Diamond: 100$  
 
 Steel Coin: 0.1$  
