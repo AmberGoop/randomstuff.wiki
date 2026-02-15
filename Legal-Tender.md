@@ -8,7 +8,7 @@ Raw Iron: 10$
 Raw Gold: 20$   
 Diamond: 100$  
 
-Steel Coin: 0.1$  
+Steel Coin: 0.25$  
 Brass Coin: 1$  
 Zinc Coin: 5$  
 Gold Coin: 10$  
