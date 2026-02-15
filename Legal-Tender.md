@@ -1,12 +1,12 @@
 # New Haumea
 
+## Valid Legal Tender
 Steel Coin: 0.25$  
 Brass Coin: 1$  
 Zinc Coin: 5$  
 Gold Coin: 10$  
 Diamond Coin: 50$  
 
-## Valid Legal Tender
 Steel Ingot: 0.5$  
 Stone Coal: 1$  
 Brass Ingot: 5$  
